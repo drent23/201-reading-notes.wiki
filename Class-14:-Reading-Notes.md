@@ -13,7 +13,8 @@
 ## What should you do if your computer is infected with ransomware?
 - The first thing I would do is try to capture the "ransom note", if any.  The next step would be to disconnect it from the internet, and then disconnect it from the network and shared resources and external devices. I would then wipe the OS then reinstall it, and, finally, I would change all of my passwords.  
 
-## Compare and contrast malware removal techniques in Windows PCs with those in other operating systems like macOS or Linux. How might these different approaches reflect the cultural values and priorities of the technology users? Some cultures tend to believe one OS, like macOS, is safter than another, and so they may not be as proactive in hardening their respective systems.  Additionally, some cultures may believe that an AV is meant to protect their computers from all malware, and so they don't go above and beyond to install malware scanners, harden their routers, and other precautionary measures.  This could lead to system infections.
+## Compare and contrast malware removal techniques in Windows PCs with those in other operating systems like macOS or Linux. How might these different approaches reflect the cultural values and priorities of the technology users? 
+- Some cultures tend to believe one OS, like macOS, is safter than another, and so they may not be as proactive in hardening their respective systems.  Additionally, some cultures may believe that an AV is meant to protect their computers from all malware, and so they don't go above and beyond to install malware scanners, harden their routers, and other precautionary measures.  This could lead to system infections.
 
 ## Things I want to know more about
 - I would like to gain some knowledge on the various types of AV and AM programs as I've only dealt with MS Defender, Symantec, and Malwarebytes.  
